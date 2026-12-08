@@ -73,7 +73,7 @@
               const texto = `Hi, i'm *${nombreVal}*.
 I'm writing from the website:
 ${mensajeVal}`;
-              const url = `https://wa.me/${telefono}`;
+              const url = `https://wa.me/${telefono}?text=${encodeURIComponent(texto)}`;
               
               feedback.textContent = "Opening WhatsApp...";
               feedback.className = 'form-feedback is-success';
