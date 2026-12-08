@@ -21,15 +21,14 @@ const second = 0;
 
 const timeOut = new Date(year, month, day, hour, minute, second);
 const header = document.querySelector("#hero");
-let show = true;
 
 document.getElementById("btnCloseForm").addEventListener("click", function(){
 	document.getElementById("hidden-to-click").classList.toggle("hidden", false);
 }
 )
 document.getElementById("btnNotify").addEventListener("click", function(){
-	document.getElementById("hidden-to-click").classList.toggle("ocultar", show);
-	document.getElementById("hidden-to-click").classList.toggle("column", !(show));
+	document.getElementById("hidden-to-click").classList.toggle("ocultar", true);
+	document.getElementById("hidden-to-click").classList.toggle("column", false);
 }
 )
 
