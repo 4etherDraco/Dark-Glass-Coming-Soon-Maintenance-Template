@@ -39,8 +39,8 @@
         /*(Imagenes/Logos)*/
         
 
-  --header-img: url("/imgs/header.jpg");
-  --hourglass: url("/imgs/hourglass1.svg");
+  --header-img: url("./imgs/header.jpg");
+  --hourglass: url("./imgs/hourglass1.png");
 
   
 }
