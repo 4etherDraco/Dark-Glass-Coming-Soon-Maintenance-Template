@@ -47,7 +47,7 @@
             });
 
             form.addEventListener('submit', function (e) {
-              e.preventEvent();
+              e.preventDefault();
 
               const nombreVal = nombre.value.trim();
               const mensajeVal = mensaje.value.trim();
