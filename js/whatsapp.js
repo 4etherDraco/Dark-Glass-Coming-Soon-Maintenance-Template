@@ -69,7 +69,7 @@
               //el siguiente ejemplo es de un numero de telefono venezolano (+58), la variable telefono modificala y coloca el codigo de tu pais seguido de tu numero telefonico
 
               //Replace with your country code + phone number without + or spaces. example: +58 (Venezuela) + 4128496132 = 584128496132
-              const telefono = "numero internacion"; // Cambia por tu número
+              const telefono = "584128496132"; // Cambia por tu número
               const texto = `Hi, i'm *${nombreVal}*.
 I'm writing from the website:
 ${mensajeVal}`;
