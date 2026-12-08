@@ -70,9 +70,8 @@
 
               //Replace with your country code + phone number without + or spaces. example: +58 (Venezuela) + 4128496132 = 584128496132
               const telefono = "584128496132"; // Cambia por tu número
-              const texto = `Hi, i'm *${nombreVal}*.
-I'm writing from the website:
-${mensajeVal}`;
+                    const website = ""
+              const texto = `Hi, i'm *${nombreVal}*. I'm writing from the website ${https://4etherdraco.github.io/Dark-Glass-Coming-Soon-Maintenance-Template/?nombre=Juan+Pelaez&mensaje=sds}, and i am writing for: ${mensajeVal}`;
               const url = `https://wa.me/${telefono}?text=${encodeURIComponent(texto)}`;
               
               feedback.textContent = "Opening WhatsApp...";
