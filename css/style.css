@@ -42,10 +42,6 @@
   --header-img: url("./imgs/header.jpg");
   --hourglass: url("./imgs/hourglass1.svg");
 
-  --instagram-img:url("./imgs/hourglass1.svg");
-  --facebook-img:url("./imgs/hourglass1.svg");
-  --x-img:url("./imgs/hourglass1.svg");
-
   
 }
 ::-webkit-scrollbar {
