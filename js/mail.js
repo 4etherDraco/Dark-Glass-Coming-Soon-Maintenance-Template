@@ -31,11 +31,11 @@
 
 
               //|---------------------------EDIT THIS:--------------------------------------------------------------------------------------|
-              const website = "https://4etherdraco.github.io/Dark-Glass-Coming-Soon-Maintenance-Template/"
+              const website = `https://4etherdraco.github.io/Dark-Glass-Coming-Soon-Maintenance-Template/`;
               
-              const to = "pelaezopsu2025@gmail.com";
-              const subject = encodeURIComponent("Hello, i'm ${nombreVal} and i'm from of the website : ${website}.");
-              const body = encodeURIComponent("${mensajeVal}");
+              const to = `pelaezopsu2025@gmail.com`;
+              const subject = encodeURIComponent(`Hello, i'm ${nombreVal} and i'm from of the website : ${website}.`);
+              const body = encodeURIComponent(`${mensajeVal}`);
               window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
               //|----------------------------------------------------------------------------------------------------------------------------|
             });
