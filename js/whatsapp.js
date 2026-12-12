@@ -1,47 +1,11 @@
 
           (function () {
-            const overlay = document.getElementById('formOverlay');
-            const form = document.getElementById('formWhatsapp');
-            const btnNotify = document.getElementById('btnNotify');
-            const btnClose = document.getElementById('btnCloseForm');
-            const btnCancel = document.getElementById('btnCancelForm');
-            const nombre = document.getElementById('nombre');
-            const mensaje = document.getElementById('mensaje');
-            const feedback = document.getElementById('formFeedback');
-            const counter = document.getElementById('mensajeCount');
-
-            function openForm() {
-              overlay.classList.remove('ocultar');
-              overlay.setAttribute('aria-hidden', 'false');
-              feedback.textContent = '';
-              feedback.className = 'form-feedback';
-              window.setTimeout(function () { nombre.focus(); }, 120);
-            }
-
-            function closeForm() {
-            const head = document.getElementById("hidden-to-click");
-            head.classList.toggle("ocultar", false);
-            head.classList.toggle("column", true);
-              overlay.classList.add('ocultar');
-              overlay.setAttribute('aria-hidden', 'true');
-              
-              btnNotify.focus();
-            }
-
-            btnNotify.addEventListener('click', openForm);
-            btnClose.addEventListener('click', closeForm);
-            btnCancel.addEventListener('click', closeForm);
-
-            overlay.addEventListener('click', function (e) {
-              if (e.target === overlay) closeForm();
-            });
-
-            document.addEventListener('keydown', function (e) {
-              if (e.key === 'Escape' && !overlay.classList.contains('ocultar')) {
-                closeForm();
-              }
-            });
-
+          const nombre = document.getElementById('nombre');
+          const form = document.getElementById('formWhatsapp');
+          const mensaje = document.getElementById('mensaje');
+          const feedback = document.getElementById('formFeedback');
+          const counter = document.getElementById('mensajeCount');
+                    
             mensaje.addEventListener('input', function () {
               counter.textContent = String(mensaje.value.length);
             });
@@ -70,7 +34,7 @@
 
               //Replace with your country code + phone number without + or spaces. example: +58 (Venezuela) + 4128496132 = 584128496132
               const telefono = "584128496132"; // Cambia por tu número
-                    const website = "https://4etherdraco.github.io/Dark-Glass-Coming-Soon-Maintenance-Template/"
+          const website = "https://4etherdraco.github.io/Dark-Glass-Coming-Soon-Maintenance-Template/"
               const texto = `Hi, i'm *${nombreVal}*.\nI'm writing from the website: ${website}\n and i have this message for you: '${mensajeVal}'`;
               const url = `https://wa.me/${telefono}?text=${encodeURIComponent(texto)}`;
               
