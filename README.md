@@ -62,24 +62,7 @@ Los scripts activos están cargados desde `index.html`. Actualmente se utilizan 
 
 ## Inicio rápido
 
-No se requiere instalar paquetes ni ejecutar un servidor de compilación.
-
-### Vista previa local
-
-```bash
-python3 -m http.server 8000
-```
-
-Después abre http://localhost:8000/.
-
-También puedes abrir `index.html` directamente desde tu navegador.
-
-### Con Visual Studio Code
-
-1. Instala la extensión **Live Server**.
-2. Abre el proyecto.
-3. Haz clic derecho sobre `index.html`.
-4. Selecciona **Open with Live Server**.
+No necesitas instalar Python ni dependencias, ni iniciar un servidor. Abre `index.html` directamente en tu navegador.
 
 ## Personalización
 
