@@ -57,7 +57,7 @@ const texto = `Hi, I'm *${nombreVal}*.\nI'm writing from the website:\n${mensaje
 Most of the visual styling is controlled from the `:root` block at the top of `css/style.css`:
 
 - **Color Scheme:** Edit `--primary-color`, `--primary-color-glass`, `--secundary-color`, `--secondary-color-glass`, `--tertiary-color`, `--quaternary-color`, `--font-color`, and `--font-color-secundary` to match your brand palette.
-- **Typography:** Update `--text-font-primary` and `--text-font-secondary`. If you switch to a different Google Font, remember to update the `<link>` tag in `<head>` inside `Index.html`.
+- **Typography:** Update `--text-font-primary` and `--text-font-secondary`. If you switch to a different Google Font, remember to update the `<link>` block in `<head>` inside `Index.html`.
 - **Background & Hourglass Icon:** Update `--header-img` and `--hourglass` in `:root`, or replace the image files directly inside `css/imgs/`.
 
 ### 4. Brand Content, Metadata & Social Links (`Index.html`)
@@ -65,7 +65,7 @@ Open `Index.html` and update the visible text, metadata, and links:
 
 - **Browser Title & Favicon:** Update `<title>` and `<link rel="icon" href="./css/imgs/Logo-Empresa.png">` inside `<head>`.
 - **Logo & Social Media Links:** Replace the default logo (`./css/imgs/Logo-Principal.png`) and update the social URLs (`Instagram`, `#Facebook`, `#X`) in both the top navigation bar and the footer.
-- **Hero Headlines & CTA:** Edit the main title (`<h1>Aether Draco</h1>`), status message (`<h2>This page is being updated</h2>`), and button label (`Notify me`).
+- **Hero Headlines & CTA:** Edit the main title (`<h1>Aether Draco</h1>`), status message (`<h2>Aether's website is being updated</h2>`), and button label (`Notify me`).
 - **Contact Modal Copy:** Customize the modal eyebrow, title, subtitle, placeholders, and helper text inside `#formOverlay`.
 - **About Us & Copyright:** Update the brand description inside `#Nosotros` and the copyright notice in `#copy`.
 
@@ -75,13 +75,13 @@ Open `Index.html` and update the visible text, metadata, and links:
 
 1. Extract the template files and keep the folder structure intact (`Index.html`, `css/`, and `js/`).
 2. Complete the edits listed in the **Customization Guide** above.
-3. Upload the files to your web hosting server or open `Index.html` directly in any modern browser to preview your changes.
+3. Upload the files to your web hosting server or open `Index.html` directly in a modern browser to preview it.
 
 ---
 
 ## Browser Compatibility
 
-Compatible with all modern browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge, Safari, and Opera.
+Compatible with all modern browsers, including Google Chrome, Microsoft Edge, Mozilla Firefox, Safari, and Opera.
 
 ---
 
@@ -89,4 +89,4 @@ Compatible with all modern browsers, including Google Chrome, Mozilla Firefox, M
 
 - **Author:** Aether Draco (Peláez Yélamo, Juan David)
 - **Fonts:** Google Fonts (`Inter`, `Pixelify Sans`, `Press Start 2P`)
-- **License:** Copyright (c) 2026 Aether Draco. All rights reserved. Please refer to your marketplace license terms for permitted personal and commercial use.
+- **License:** [Proprietary License — LICENSE.MD](LICENSE.MD). Redistribution, resale, sublicensing, public source publication, and reuse as part of reusable codebases or templates are prohibited without written permission.
