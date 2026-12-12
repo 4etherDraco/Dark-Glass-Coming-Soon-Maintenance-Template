@@ -16,7 +16,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap" rel="stylesheet">
 <script src="./js/script.js" defer></script>
 <script src="./js/form.js" defer></script>
-	
 <!--<script src="./js/whatsapp.js" defer></script>-->
 <script src="./js/mail.js" defer></script>
 
@@ -95,6 +94,17 @@
           Notify me
         </button>
       </div>
+
+
+        <div id="formOverlay" class="form-overlay ocultar" aria-hidden="true">
+			<form action="https://api.web3forms.com/submit" method="POST">
+			  <input type="hidden" name="access_key" value="ee4ee331-c5a3-4689-994e-a51ea3ff8c98">
+			  <input type="text" name="name" required>
+			  <input type="email" name="email" required>
+			  <textarea name="message" required></textarea>
+			  <button type="submit">Submit</button>
+			</form>
+			
           <form id="formWhatsapp" class="formulario ocultar" novalidate>
             <div class="form-header">
               <div class="form-header-text">
