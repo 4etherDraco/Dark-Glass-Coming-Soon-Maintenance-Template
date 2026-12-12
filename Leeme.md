@@ -232,4 +232,6 @@ Peláez Yélamo, Juan David
 
 Copyright (c) 2026 Aether Draco. Todos los derechos reservados.
 
+Puedes comprar una licencia o la plantilla oficial en: [Codester — Dark Glass Coming Soon HTML Template](https://www.codester.com/items/78755/dark-glass-coming-soon-html-template?ref=juandavidpelezylamo)
+
 Este proyecto no incluye un archivo de licencia abierto. Consulta los permisos asociados a tu compra o distribución antes de reutilizarlo o redistribuirlo.

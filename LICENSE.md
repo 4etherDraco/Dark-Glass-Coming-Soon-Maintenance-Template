@@ -109,4 +109,4 @@ This License shall be governed by and construed in accordance with the laws of t
 For questions, extended multi-project licenses, or written permissions beyond the scope of this License, contact the Licensor before using the Software:
 
 - **Licensor:** Aether Draco (Peláez Yélamo, Juan David)
-- **Contact / Portfolio:** [Insert your email address or official store/profile URL here]
+- **Authorized Store:** [Codester — Dark Glass Coming Soon HTML Template](https://www.codester.com/items/78755/dark-glass-coming-soon-html-template?ref=juandavidpelezylamo)

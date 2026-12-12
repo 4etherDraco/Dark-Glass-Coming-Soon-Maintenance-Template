@@ -89,4 +89,5 @@ Compatible with all modern browsers, including Google Chrome, Mozilla Firefox, M
 
 - **Author:** Aether Draco (Peláez Yélamo, Juan David)
 - **Fonts:** Google Fonts (`Inter`, `Pixelify Sans`, `Press Start 2P`)
+- **Purchase:** [Buy a valid license or template from Codester](https://www.codester.com/items/78755/dark-glass-coming-soon-html-template?ref=juandavidpelezylamo)
 - **License:** [Proprietary License — LICENSE.MD](LICENSE.MD). Redistribution, resale, sublicensing, public source publication, and reuse as part of reusable codebases or templates are prohibited without written permission.
