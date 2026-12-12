@@ -5,43 +5,43 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
 
-Plantilla responsive de mantenimiento y lanzamiento construida con HTML, CSS y JavaScript puro. Presenta una interfaz oscura con estilo glassmorphism, contador regresivo animado, navegación a redes sociales y formulario de contacto configurable.
+Plantilla responsive de mantenimiento y lanzamiento construida con HTML, CSS y JavaScript puro. Presenta una interfaz oscura con efecto glassmorphism, contador regresivo animado, navegación a redes sociales y formulario de contacto configurable.
 
 **Demo:** https://4etherdraco.github.io/Dark-Glass-Coming-Soon-Maintenance-Template/
 
-## Caracteristicas
+## Características
 
 - Interfaz oscura con efecto glassmorphism.
 - Cuenta regresiva hasta una fecha y hora configurables.
-- Diseno responsive para escritorio, tablet y dispositivos moviles.
+- Diseño responsive para escritorio, tablet y dispositivos móviles.
 - Icono de reloj de arena animado mediante CSS.
 - Formulario modal accesible con contador de 1000 caracteres.
-- Validacion de nombre y mensaje.
-- Contacto por correo electronico mediante `mailto:`.
-- Integracion opcional con WhatsApp mediante `wa.me`.
-- Redes sociales configurables en la cabecera y el pie de pagina.
-- Sin dependencias, frameworks ni proceso de compilacion.
+- Validación de nombre y mensaje.
+- Contacto por correo electrónico mediante `mailto:`.
+- Integración opcional con WhatsApp mediante `wa.me`.
+- Redes sociales configurables en la cabecera y el pie de página.
+- Sin dependencias, frameworks ni proceso de compilación.
 - Compatible con navegadores modernos.
 
 ## Vista previa
 
 Abre [`index.html`](./index.html) directamente o publica la carpeta completa con GitHub Pages.
 
-## Tecnologias
+## Tecnologías
 
-| Tecnologia | Uso |
+| Tecnología | Uso |
 |---|---|
-| HTML5 | Estructura y contenido semantico |
-| CSS3 | Variables de tema, layout, animaciones y diseno responsive |
-| JavaScript | Temporizador, modal y envio de contacto |
-| Google Fonts | Fuentes Inter y Plus Jakarta Sans |
-| Google Tag Manager | Analitica opcional |
+| HTML5 | Estructura y contenido semántico |
+| CSS3 | Variables de tema, diseño, animaciones y responsive |
+| JavaScript | Temporizador, modal y envío de contacto |
+| Google Fonts | Fuentes Inter, Pixelify Sans y Press Start 2P |
+| Google Tag Manager | Analítica opcional |
 
 ## Estructura del proyecto
 
 ```text
 .
-├── index.html          # Pagina principal y contenido visible
+├── index.html          # Página principal y contenido visible
 ├── css/
 │   ├── style.css       # Tema, layout, modal y media queries
 │   └── imgs/
@@ -52,17 +52,17 @@ Abre [`index.html`](./index.html) directamente o publica la carpeta completa con
 │       ├── Logo-Principal.png
 │       └── logo-white.png
 └── js/
-    ├── script.js       # Contador regresivo y comportamiento de la pagina
-    ├── form.js         # Apertura, cierre y validacion del modal
-    ├── mail.js         # Envio de mensajes por correo electronico
-    └── whatsapp.js     # Integracion alternativa por WhatsApp
+    ├── script.js       # Contador regresivo y comportamiento de la página
+    ├── form.js         # Apertura, cierre y validación del modal
+    ├── mail.js         # Envío de mensajes por correo electrónico
+    └── whatsapp.js     # Integración alternativa por WhatsApp
 ```
 
-Los scripts activos estan cargados desde `index.html`. Actualmente se utilizan `script.js`, `form.js` y `mail.js`.
+Los scripts activos están cargados desde `index.html`. Actualmente se utilizan `script.js`, `form.js` y `mail.js`.
 
-## Inicio rapido
+## Inicio rápido
 
-No se requiere instalar paquetes ni ejecutar un servidor de compilacion.
+No se requiere instalar paquetes ni ejecutar un servidor de compilación.
 
 ### Vista previa local
 
@@ -70,18 +70,18 @@ No se requiere instalar paquetes ni ejecutar un servidor de compilacion.
 python3 -m http.server 8000
 ```
 
-Despues abre http://localhost:8000/.
+Después abre http://localhost:8000/.
 
-Tambien puedes abrir `index.html` directamente desde tu navegador.
+También puedes abrir `index.html` directamente desde tu navegador.
 
 ### Con Visual Studio Code
 
-1. Instala la extension **Live Server**.
+1. Instala la extensión **Live Server**.
 2. Abre el proyecto.
 3. Haz clic derecho sobre `index.html`.
 4. Selecciona **Open with Live Server**.
 
-## Personalizacion
+## Personalización
 
 ### 1. Fecha de lanzamiento
 
@@ -98,9 +98,9 @@ const second = 0;
 
 `new Date(year, month, day, hour, minute, second)` crea la fecha con la zona horaria local del navegador. Cuando la fecha se alcanza, el temporizador termina y deja de actualizar los valores visibles.
 
-### 2. Metodo de contacto
+### 2. Método de contacto
 
-La opcion activa es el correo electronico. En `js/mail.js`, modifica:
+La opción activa es el correo electrónico. En `js/mail.js`, modifica:
 
 ```javascript
 const website = "https://tu-dominio.com/";
@@ -111,7 +111,7 @@ Al enviar el formulario, el navegador abre el cliente de correo configurado con 
 
 #### Usar WhatsApp
 
-El proyecto incluye `js/whatsapp.js` como opcion alternativa. Sustituye la carga de `js/mail.js` por `js/whatsapp.js` en `index.html`:
+El proyecto incluye `js/whatsapp.js` como opción alternativa. Sustituye la carga de `js/mail.js` por `js/whatsapp.js` en `index.html`:
 
 ```html
 <script src="./js/script.js" defer></script>
@@ -120,16 +120,16 @@ El proyecto incluye `js/whatsapp.js` como opcion alternativa. Sustituye la carga
 <script src="./js/whatsapp.js" defer></script>
 ```
 
-En `js/whatsapp.js`, reemplaza el numero y la URL del sitio:
+En `js/whatsapp.js`, reemplaza el número y la URL del sitio:
 
 ```javascript
 const telefono = "584128496132";
 const website = "https://tu-dominio.com/";
 ```
 
-El numero debe contener el codigo internacional seguido del numero local, sin `+`, espacios ni guiones. Por ejemplo, `+58 412 849 6132` se escribe como `5841284966132`.
+El número debe contener el código internacional seguido del número local, sin `+`, espacios ni guiones. Por ejemplo, `+58 412 849 6132` se escribe como `584128496132`.
 
-No cargues `mail.js` y `whatsapp.js` al mismo tiempo, porque ambos agregarian manejadores de envio al mismo formulario.
+No cargues `mail.js` y `whatsapp.js` al mismo tiempo, porque ambos agregan manejadores de envío al mismo formulario.
 
 ### 3. Identidad visual
 
@@ -162,17 +162,17 @@ Actualiza estos elementos en `index.html`:
 - El nombre `Aether Draco` y la frase `This page is being updated`.
 - El logo `css/imgs/Logo-Principal.png`.
 - Los enlaces de Instagram, Facebook y X.
-- Los titulos y textos del modal de contacto.
+- Los títulos y textos del modal de contacto.
 - El bloque `#Nosotros` y el aviso `#copy`.
-- La descripcion visible en el navegador y los enlaces de redes sociales.
+- El número de teléfono y las cuentas sociales reales.
 
-### 5. Tipografia
+### 5. Tipografía
 
-Las fuentes estan cargadas desde Google Fonts en el `<head>` de `index.html`. Si cambias las fuentes, actualiza tanto el enlace CSS como las variables:
+Las fuentes están cargadas desde Google Fonts en el `<head>` de `index.html`. Si cambias las fuentes, actualiza tanto el enlace CSS como las variables:
 
 ```css
 --text-font-primary: "Inter", sans-serif;
---text-font-secondary: "Plus Jakarta Sans", sans-serif;
+--text-font-secondary: "TuFuente", sans-serif;
 ```
 
 ## Despliegue
@@ -183,27 +183,27 @@ Las fuentes estan cargadas desde Google Fonts en el `<head>` de `index.html`. Si
 2. Selecciona **Pages** en la barra lateral.
 3. En **Build and deployment**, elige **Deploy from a branch**.
 4. Selecciona la rama `main` y la carpeta `/ (root)`.
-5. Guarda los cambios y espera a que GitHub genere la pagina.
+5. Guarda los cambios y espera a que GitHub genere la página.
 
-La URL tendra un formato similar a:
+La URL tendrá un formato similar a:
 
 ```text
 https://USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/
 ```
 
-### Hosting estatico
+### Hosting estático
 
-Puedes subir `index.html`, `css/` y `js/` a cualquier hosting estatico sin realizar una compilacion. Conserva la estructura de carpetas y las rutas relativas.
+Puedes subir `index.html`, `css/` y `js/` a cualquier hosting estático sin realizar una compilación. Conserva la estructura de carpetas y las rutas relativas.
 
 ## Rendimiento y privacidad
 
-- El sitio no usa framework ni librerias locales.
-- Las fuentes requieren conexion a Google Fonts.
+- El sitio no usa framework ni librerías locales.
+- Las fuentes requieren conexión a Google Fonts.
 - El temporizador se ejecuta completamente en el navegador.
 - Los formularios pueden abrir un servicio externo (`mailto:` o WhatsApp).
-- El proyecto incluye una carga de Google Tag Manager en `index.html`. Sustituye o elimina el contenedor si no vas a usar analitica.
+- El proyecto incluye una carga de Google Tag Manager en `index.html`. Sustituye o elimina el contenedor si no vas a usar analítica.
 
-La plantilla contiene tambien una prueba de formulario de Web3Forms dentro de `index.html`. Si no vas a utilizarlo, elimina ese bloque junto con su `access_key` para evitar interfaces duplicadas o datos enviados a un servicio que no hayas configurado.
+La plantilla contiene también una prueba de formulario de Web3Forms dentro de `index.html`. Si no vas a utilizarlo, elimina ese bloque junto con su `access_key` para evitar interfaces duplicadas o datos enviados a un servicio que no hayas configurado.
 
 ## Accesibilidad
 
@@ -214,31 +214,31 @@ El modal incluye:
 - Cierre con la tecla `Escape`.
 - Mensajes con `role="status"` y `aria-live="polite"`.
 - Indicadores visuales de enfoque.
-- Limites de longitud en nombre y mensaje.
+- Límites de longitud en nombre y mensaje.
 
 ## Compatibilidad
 
-Probado conceptualmente con navegadores modernos: Chrome, Edge, Firefox, Safari y Opera.
+Diseñado para Chrome, Edge, Firefox, Safari y Opera en sus versiones modernas.
 
-La navegacion responsive utiliza una hoja de estilos unica y CSS moderno, por lo que se recomienda usar versiones actuales de los navegadores.
+La navegación responsive utiliza CSS moderno, por lo que se recomienda usar versiones actuales de los navegadores.
 
-## Solucion de problemas
+## Solución de problemas
 
 ### El contador no aparece
 
-Comprueba que `js/script.js` se carga despues de `index.html` y que los elementos con los IDs `days`, `hours`, `minutes` y `seconds` existen.
+Comprueba que `js/script.js` se carga después de `index.html` y que los elementos con los IDs `days`, `hours`, `minutes` y `seconds` existen.
 
 ### El formulario no abre
 
-Verifica que `js/form.js` esta cargado y que no existen errores en la consola del navegador. Solo debe cargarse un servicio de envio activo.
+Verifica que `js/form.js` está cargado y que no existen errores en la consola del navegador. Solo debe cargarse un servicio de envío activo.
 
 ### El correo no se abre
 
-El navegador necesita que haya una aplicacion de correo configurada como cliente predeterminado. Algunos navegadores de escritorio tambien bloquean nuevas ventanas si el usuario no inicia la accion directamente.
+El navegador necesita que haya una aplicación de correo configurada como cliente predeterminado. Algunos navegadores de escritorio bloquean nuevas ventanas si el usuario no inicia la acción directamente.
 
 ### WhatsApp no abre
 
-Comprueba que el numero no incluye simbolos, espacios o guiones y que solo `whatsapp.js` esta activo para el envio.
+Comprueba que el número no incluye símbolos, espacios o guiones y que solo `whatsapp.js` está activo para el envío.
 
 ## Autor
 
@@ -249,4 +249,4 @@ Peláez Yélamo, Juan David
 
 Copyright (c) 2026 Aether Draco. Todos los derechos reservados.
 
-Este proyecto no incluye un archivo de licencia abierto. Consulta los permisos asociados a tu compra o distribucion antes de reutilizarlo o redistribuirlo.
+Este proyecto no incluye un archivo de licencia abierto. Consulta los permisos asociados a tu compra o distribución antes de reutilizarlo o redistribuirlo.
