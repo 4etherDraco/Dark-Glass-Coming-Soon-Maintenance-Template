@@ -1,0 +1,38 @@
+﻿/*
+ * Las variables en :root es lo que se debe editar para personalizar la pÃ¡gina web
+ * */
+
+:root {
+        /*(color variables)*/
+  --primary-color: #0C1C2C;
+  --primary-color-glass: rgba(12, 28, 44, 0.5);
+  --secundary-color: rgba(102, 178, 204, 0.18);
+  --secondary-color-glass: rgba(64, 158, 187, 0.18);
+  --tertiary-color: #66B2CC;
+  --quaternary-color: #1A3A4D;
+  
+        /*(Font color variables)*/  
+
+  --font-color: #F0F9FC;
+  --font-color-secundary: #D5F0F7;
+  
+        /*(Font-family variables)*/
+        
+  --text-font-primary: "Inter", sans-serif;
+  --text-font-secondary: "Plus Jakarta Sans", sans-serif;
+  
+        /*(Imgs/Logos)*/
+        
+  --main-logo: url("./imgs/main-logo.png");
+  --header-img: url("./imgs/header.jpg");
+  --hourglass: url("./imgs/hourglass.svg");
+  --Instagram: url(./imgs/instagram-logo.png);
+  --Facebook: url(./imgs/facebook-logo.png);
+  --X: url(./imgs/x-logo.png);
+
+
+  /* this variable change de logo to white, if you need something else, you can delete this line of code or modify*/
+  /*--filter-logo: brightness(0%) invert(1) drop-shadow(5px 5px 10px var(--secondary-color-glass));*/
+  
+}
+
