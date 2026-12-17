@@ -321,7 +321,7 @@ Insert the analytics provider script into `index.html` before `</head>`.
 
 - Fonts: [Inter](https://fonts.google.com/specimen/Inter), [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans), and [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) via Google Fonts.
 - Social logos: Instagram, Facebook, and X brand assets used according to their respective brand guidelines.
-- Licensed under Codester's Regular / Extended License terms.
+- Licensed under [Codester's Regular / Extended License terms](LICENSE.md).
 
 ---
 
