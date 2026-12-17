@@ -86,15 +86,7 @@ A modern glassmorphism-style "Coming Soon" and maintenance page template with a 
 
 ### 1. Open locally
 
-Open `index.html` directly in a browser for the basic UI preview.
-
-For Google Sheets testing, serve the project through a local HTTP server because browser cross-origin and `file://` behavior can block `fetch`:
-
-```bash
-python3 -m http.server 8080
-```
-
-Then open `http://localhost:8080/`.
+Open `index.html` directly in a browser.
 
 ### 2. Configure the countdown
 
